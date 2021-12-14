@@ -1,1 +1,1 @@
-https://github.com/Reem-Alonazi/Advanced-Programming-Project/blob/master/register.png
+https://github.com/Reem-Alonazi/Advanced-Programming-Project/blob/master/splash.png
