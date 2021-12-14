@@ -1,1 +1,1 @@
-![](C:\Users\Reem ALonazi\Desktop/splash.png)
+file:///C:/Users/Reem%20ALonazi/Desktop/splash.png
