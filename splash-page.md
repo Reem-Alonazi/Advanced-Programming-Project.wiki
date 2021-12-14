@@ -1,1 +1,1 @@
-file:///C:/Users/Reem%20ALonazi/Desktop/splash.png
+https://github.com/Reem-Alonazi/Advanced-Programming-Project/blob/master/register.png
